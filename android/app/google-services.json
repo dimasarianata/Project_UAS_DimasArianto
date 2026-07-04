@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "166138280821",
+    "project_id": "konsultan-tech",
+    "storage_bucket": "konsultan-tech.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:166138280821:android:ba263a8c745d0a74c7313c",
+        "android_client_info": {
+          "package_name": "com.example.my_pertamina_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3ppKIHzmWZ12RNxQ9IuOZT7T73Jhnc9g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:166138280821:android:831707fb809ab8d9c7313c",
+        "android_client_info": {
+          "package_name": "dimdim.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3ppKIHzmWZ12RNxQ9IuOZT7T73Jhnc9g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
